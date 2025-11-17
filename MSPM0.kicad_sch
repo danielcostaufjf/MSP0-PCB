@@ -1,0 +1,20 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "44e1a7f8-fa16-4494-be1e-d2779b64462b")
+	(paper "A4")
+	(title_block
+		(title "MSPM0 Board")
+		(date "2025-11-14")
+		(rev "A")
+		(company "Daniel da Costa")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
